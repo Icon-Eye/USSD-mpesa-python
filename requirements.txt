@@ -1,8 +1,8 @@
-certifi==2018.4.16
+certifi==2026.10.18
 chardet==3.0.4
-future==0.16.0
-idna==2.7
-requests==2.20.0
+future==1.0.0
+idna==3.15
+requests==2.33.0
 six==1.11.0
-urllib3==1.26.5
-pytest==3.6.1
+urllib3==2.8.0
+pytest==9.0.3
